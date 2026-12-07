@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+qdrant_data/
+pg_data/
+
+locust_benchmark_*.csv
+ragas_benchmark_report.csv
